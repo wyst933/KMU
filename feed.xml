@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>KMU-KI-Podcast</title>
+    <link>https://wyst933.github.io/KMU/</link>
+    <atom:link href="https://wyst933.github.io/KMU/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>KI für Schweizer KMU – praxisnah, ohne Fachjargon. Jede Episode zeigt dir konkret, wie du KI in deinem Betrieb einsetzen kannst.</description>
+    <language>de-ch</language>
+    <copyright>© 2025 Stefan Wyder</copyright>
+    <itunes:author>Stefan Wyder</itunes:author>
+    <itunes:owner>
+      <itunes:name>Stefan Wyder</itunes:name>
+      <itunes:email>hallo@kmu-ki-podcast.ch</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://wyst933.github.io/KMU/assets/images/og-image.svg"/>
+    <itunes:category text="Business"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+
+    <item>
+      <title>EP08: Wie ChatGPT meinen Arbeitsalltag auf den Kopf gestellt hat</title>
+      <link>https://wyst933.github.io/KMU/episodes/ep08.html</link>
+      <description>Stefan zeigt offen, welche KI-Tools im Alltag wirklich funktionieren und welche überschätzt sind. Mit konkreten Tipps für KMU-Inhaber.</description>
+      <pubDate>Mon, 02 Jun 2025 08:00:00 +0200</pubDate>
+      <guid>https://wyst933.github.io/KMU/episodes/ep08.html</guid>
+      <itunes:duration>22:00</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+    </item>
+
+    <item>
+      <title>EP07: KI-gestützte Texterstellung: Schneller schreiben, besser klingen</title>
+      <link>https://wyst933.github.io/KMU/episodes/ep07.html</link>
+      <description>Von Produktbeschreibungen bis Social-Media-Posts – KI kann Texte generieren, die wirklich nach deinem KMU klingen.</description>
+      <pubDate>Mon, 05 May 2025 08:00:00 +0200</pubDate>
+      <guid>https://wyst933.github.io/KMU/episodes/ep07.html</guid>
+      <itunes:duration>19:00</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+    </item>
+
+    <item>
+      <title>EP06: Was kostet KI wirklich? Eine ehrliche Rechnung</title>
+      <link>https://wyst933.github.io/KMU/episodes/ep06.html</link>
+      <description>Monatliche Abos, Implementierungskosten, Zeitaufwand – Stefan rechnet durch, was KI im ersten Jahr wirklich kostet.</description>
+      <pubDate>Mon, 19 May 2025 08:00:00 +0200</pubDate>
+      <guid>https://wyst933.github.io/KMU/episodes/ep06.html</guid>
+      <itunes:duration>26:00</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+    </item>
+
+    <item>
+      <title>EP05: Prozesse automatisieren ohne Programmierkenntnisse</title>
+      <link>https://wyst933.github.io/KMU/episodes/ep05.html</link>
+      <description>Make.com, Zapier, n8n – welche No-Code-Plattform eignet sich für welches KMU?</description>
+      <pubDate>Mon, 07 Apr 2025 08:00:00 +0200</pubDate>
+      <guid>https://wyst933.github.io/KMU/episodes/ep05.html</guid>
+      <itunes:duration>31:00</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+    </item>
+
+    <item>
+      <title>EP04: KI und das Schweizer Datenschutzgesetz</title>
+      <link>https://wyst933.github.io/KMU/episodes/ep04.html</link>
+      <description>Das revidierte DSG verunsichert viele KMU. Stefan klärt auf, was du konkret beachten musst.</description>
+      <pubDate>Mon, 21 Apr 2025 08:00:00 +0200</pubDate>
+      <guid>https://wyst933.github.io/KMU/episodes/ep04.html</guid>
+      <itunes:duration>24:00</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+    </item>
+
+    <item>
+      <title>EP03: Bessere Kundenkommunikation mit KI</title>
+      <link>https://wyst933.github.io/KMU/episodes/ep03.html</link>
+      <description>KI-Texte müssen nicht nach KI klingen. Stefan zeigt, wie du KI so einsetzt, dass sie wirklich hilfreich ist.</description>
+      <pubDate>Mon, 10 Mar 2025 08:00:00 +0100</pubDate>
+      <guid>https://wyst933.github.io/KMU/episodes/ep03.html</guid>
+      <itunes:duration>28:00</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+    </item>
+
+    <item>
+      <title>EP02: KI-Strategie für KMU: Wo fängst du an?</title>
+      <link>https://wyst933.github.io/KMU/episodes/ep02.html</link>
+      <description>Der häufigste Fehler beim KI-Einstieg: zu groß denken. Stefan zeigt, warum kleine Schritte besser funktionieren.</description>
+      <pubDate>Mon, 10 Feb 2025 08:00:00 +0100</pubDate>
+      <guid>https://wyst933.github.io/KMU/episodes/ep02.html</guid>
+      <itunes:duration>21:00</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+    </item>
+
+    <item>
+      <title>EP01: Willkommen beim KMU-KI-Podcast</title>
+      <link>https://wyst933.github.io/KMU/episodes/ep01.html</link>
+      <description>Stefan stellt sich vor, erklärt warum er diesen Podcast macht und was KI für Schweizer KMU bedeutet.</description>
+      <pubDate>Mon, 13 Jan 2025 08:00:00 +0100</pubDate>
+      <guid>https://wyst933.github.io/KMU/episodes/ep01.html</guid>
+      <itunes:duration>14:00</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+    </item>
+  </channel>
+</rss>

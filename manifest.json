@@ -1,0 +1,13 @@
+{
+  "name": "KMU-KI-Podcast",
+  "short_name": "KMU-KI",
+  "description": "KI für Schweizer KMU – praxisnah, ohne Fachjargon",
+  "start_url": "/KMU/",
+  "display": "browser",
+  "background_color": "#050810",
+  "theme_color": "#3B82F6",
+  "lang": "de-CH",
+  "icons": [
+    { "src": "assets/svg/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

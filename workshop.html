@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KI-Standortbestimmung Workshop – CHF 1'800 | KMU-KI-Podcast</title>
+  <meta name="description" content="Halbtages-Workshop: Wir analysieren dein KMU, finden die besten KI-Einstiegspunkte und erstellen deinen 90-Tage-Aktionsplan. CHF 1'800, Ergebnisse garantiert.">
+  <link rel="canonical" href="https://wyst933.github.io/KMU/workshop.html">
+  <meta property="og:title" content="KI-Standortbestimmung Workshop für Schweizer KMU">
+  <meta property="og:description" content="Halbtages-Workshop: Dein konkreter KI-Fahrplan für CHF 1'800.">
+  <meta property="og:url" content="https://wyst933.github.io/KMU/workshop.html">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <style>
+    .faq-item { border-bottom: 1px solid var(--clr-border); padding: var(--sp-6) 0; }
+    .faq-question { font-weight: 700; color: var(--clr-white); font-size: var(--text-lg); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-answer { color: var(--clr-text-muted); line-height: 1.75; margin-top: var(--sp-4); font-size: var(--text-base); }
+    .process-step { display: flex; gap: var(--sp-6); align-items: flex-start; }
+    .process-step__num { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--clr-accent), var(--clr-accent-2)); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: var(--text-lg); color: white; flex-shrink: 0; }
+    .process-step__content h3 { font-size: var(--text-xl); font-weight: 700; color: var(--clr-white); margin-bottom: var(--sp-2); }
+    .process-step__content p { color: var(--clr-text-muted); line-height: 1.7; }
+    .process-steps { display: flex; flex-direction: column; gap: var(--sp-10); }
+    .guarantee-badge { display: inline-flex; align-items: center; gap: var(--sp-3); background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.25); border-radius: var(--r-xl); padding: var(--sp-4) var(--sp-6); color: #6EE7B7; font-weight: 600; }
+    .comparison-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-6); }
+    @media (max-width: 640px) { .comparison-grid { grid-template-columns: 1fr; } }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "KI-Standortbestimmung für KMU",
+    "description": "Halbtages-Workshop zur KI-Analyse und Strategie für Schweizer KMU",
+    "provider": { "@type": "Person", "name": "Stefan Wyder" },
+    "offers": { "@type": "Offer", "price": "1800", "priceCurrency": "CHF" }
+  }
+  </script>
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-orb aurora-orb-1"></div>
+    <div class="aurora-orb aurora-orb-2"></div>
+    <div class="aurora-orb aurora-orb-3"></div>
+  </div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <nav class="nav" role="navigation" aria-label="Hauptnavigation">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo">
+          <div class="nav__logo-icon" aria-hidden="true">🤖</div>
+          <span>KMU-KI-Podcast</span>
+        </a>
+        <div class="nav__links">
+          <a href="podcast.html">Podcast</a>
+          <a href="episoden.html">Episoden</a>
+          <a href="blog.html">Blog</a>
+          <a href="workshop.html" class="active">Workshop</a>
+          <a href="ueber.html">Über</a>
+          <a href="kontakt.html">Kontakt</a>
+        </div>
+        <div class="nav__cta">
+          <a href="#anfrage" class="btn btn--primary btn--sm">Workshop anfragen</a>
+          <button class="nav__hamburger" aria-label="Menü öffnen" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="nav__mobile">
+      <a href="podcast.html">🎙️ Podcast</a>
+      <a href="episoden.html">📋 Episoden</a>
+      <a href="blog.html">📝 Blog</a>
+      <a href="workshop.html">🎯 Workshop</a>
+      <a href="ueber.html">👤 Über uns</a>
+      <a href="kontakt.html">✉️ Kontakt</a>
+    </div>
+  </nav>
+
+  <div class="wrapper">
+
+    <!-- Hero -->
+    <section class="hero" style="min-height:auto;padding:calc(var(--sp-32) + 60px) 0 var(--sp-20);">
+      <div class="container">
+        <div class="hero__eyebrow">
+          <span>🎯</span><span>Workshop-Angebot</span>
+        </div>
+        <h1 class="hero__title" style="max-width:820px;">
+          KI-Standortbestimmung<br>
+          <span class="gradient-text">für dein KMU</span>
+        </h1>
+        <p class="hero__subtitle">
+          In einem halbtägigen Workshop analysieren wir dein Unternehmen, finden die besten KI-Einstiegspunkte und erstellen deinen konkreten 90-Tage-Aktionsplan. Kein Fachjargon. Keine leeren Versprechen. Nur konkrete nächste Schritte.
+        </p>
+        <div class="hero__cta">
+          <a href="#anfrage" class="btn btn--primary btn--lg">🎯 Jetzt anfragen</a>
+          <a href="#ablauf" class="btn btn--secondary btn--lg">📋 Ablauf ansehen</a>
+        </div>
+        <div class="mt-10">
+          <div class="guarantee-badge">
+            <span style="font-size:1.4em;">🛡️</span>
+            <span>Zufriedenheitsgarantie: Wenn du nach dem Workshop keine konkreten Schritte hast, bekommst du dein Geld zurück.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vergleich: vorher / nachher -->
+    <section>
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="section-label">Dein Vorher-Nachher</div>
+          <h2 class="section-title">Was sich nach dem<br><span class="gradient-text">Workshop ändert</span></h2>
+        </div>
+        <div class="comparison-grid">
+          <div class="card reveal" style="border-color:rgba(239,68,68,0.2);background:rgba(239,68,68,0.05);">
+            <h3 style="color:#FCA5A5;font-size:var(--text-xl);font-weight:700;margin-bottom:var(--sp-6);">😟 Vorher</h3>
+            <ul style="display:flex;flex-direction:column;gap:var(--sp-4);">
+              <li style="display:flex;gap:var(--sp-3);color:var(--clr-text-muted);"><span style="color:#FCA5A5;flex-shrink:0;">✗</span> Du weißt nicht, wo du mit KI anfangen sollst</li>
+              <li style="display:flex;gap:var(--sp-3);color:var(--clr-text-muted);"><span style="color:#FCA5A5;flex-shrink:0;">✗</span> KI-Tools wirken überwältigend und zeitraubend</li>
+              <li style="display:flex;gap:var(--sp-3);color:var(--clr-text-muted);"><span style="color:#FCA5A5;flex-shrink:0;">✗</span> Du fragst dich, ob die Konkurrenz schon voraus ist</li>
+              <li style="display:flex;gap:var(--sp-3);color:var(--clr-text-muted);"><span style="color:#FCA5A5;flex-shrink:0;">✗</span> Jede KI-Lösung fühlt sich zu groß oder zu teuer an</li>
+              <li style="display:flex;gap:var(--sp-3);color:var(--clr-text-muted);"><span style="color:#FCA5A5;flex-shrink:0;">✗</span> Kein Überblick, welche Tools wirklich sicher sind</li>
+            </ul>
+          </div>
+          <div class="card reveal reveal-delay-1" style="border-color:rgba(16,185,129,0.2);background:rgba(16,185,129,0.05);">
+            <h3 style="color:#6EE7B7;font-size:var(--text-xl);font-weight:700;margin-bottom:var(--sp-6);">😊 Nachher</h3>
+            <ul style="display:flex;flex-direction:column;gap:var(--sp-4);">
+              <li style="display:flex;gap:var(--sp-3);color:var(--clr-text-muted);"><span style="color:#6EE7B7;flex-shrink:0;">✓</span> Du kennst genau deine Top-3-KI-Einstiegspunkte</li>
+              <li style="display:flex;gap:var(--sp-3);color:var(--clr-text-muted);"><span style="color:#6EE7B7;flex-shrink:0;">✓</span> Dein 90-Tage-Plan liegt schwarz auf weiß vor dir</li>
+              <li style="display:flex;gap:var(--sp-3);color:var(--clr-text-muted);"><span style="color:#6EE7B7;flex-shrink:0;">✓</span> Du weißt genau, welche Tools du brauchst – und welche nicht</li>
+              <li style="display:flex;gap:var(--sp-3);color:var(--clr-text-muted);"><span style="color:#6EE7B7;flex-shrink:0;">✓</span> Budget und Zeitaufwand sind realistisch geplant</li>
+              <li style="display:flex;gap:var(--sp-3);color:var(--clr-text-muted);"><span style="color:#6EE7B7;flex-shrink:0;">✓</span> Du kannst morgen mit dem ersten Schritt loslegen</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ablauf -->
+    <section id="ablauf">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">Ablauf</div>
+          <h2 class="section-title">So läuft der<br><span class="gradient-text">Workshop ab</span></h2>
+          <p class="section-subtitle">4 Stunden, komplett strukturiert, vollständig auf dein KMU zugeschnitten.</p>
+        </div>
+        <div class="process-steps">
+          <div class="process-step reveal">
+            <div class="process-step__num">1</div>
+            <div class="process-step__content">
+              <h3>Vorbereitung (vor dem Workshop)</h3>
+              <p>Du füllst einen kurzen Fragebogen aus: Branche, Teamgröße, aktuelle Prozesse, Schmerzpunkte. So starten wir sofort produktiv – ohne Warm-up-Phase.</p>
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-1">
+            <div class="process-step__num">2</div>
+            <div class="process-step__content">
+              <h3>Ist-Analyse (60 Min.)</h3>
+              <p>Wir schauen uns gemeinsam an, wo dein KMU heute steht. Welche Prozesse frisst die meiste Zeit? Wo entstehen Fehler? Was nervt dich und dein Team täglich?</p>
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-2">
+            <div class="process-step__num">3</div>
+            <div class="process-step__content">
+              <h3>KI-Potenzialanalyse (90 Min.)</h3>
+              <p>Auf Basis deiner Situation identifizieren wir die 3-5 Bereiche, wo KI deinem KMU den größten Mehrwert bringt. Realistisch, umsetzbar, messbar.</p>
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-3">
+            <div class="process-step__num">4</div>
+            <div class="process-step__content">
+              <h3>Tool-Auswahl & Budgetplanung (60 Min.)</h3>
+              <p>Für jeden identifizierten Bereich empfehlen wir konkrete Tools – mit Kosten, Zeitaufwand für die Einführung und realistischer Einschätzung des ROI.</p>
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-4">
+            <div class="process-step__num">5</div>
+            <div class="process-step__content">
+              <h3>90-Tage-Aktionsplan (30 Min.)</h3>
+              <p>Du verlässt den Workshop mit einem schriftlichen Plan: Wer macht was bis wann? Mit welchem Tool? Mit welchem Budget? Erste Ergebnisse nach 30 Tagen garantiert.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leistungen & Preis -->
+    <section>
+      <div class="container">
+        <div class="workshop-card reveal">
+          <div class="badge badge--blue" style="margin:0 auto var(--sp-6);">💼 Workshop-Paket</div>
+          <h2 class="section-title" style="position:relative;z-index:1;">
+            Alles inklusive, kein<br><span class="gradient-text">versteckter Aufwand</span>
+          </h2>
+          <div class="workshop-card__price" style="position:relative;z-index:1;">
+            CHF 1'800<span>.–</span>
+          </div>
+          <p style="position:relative;z-index:1;color:var(--clr-text-muted);margin-bottom:var(--sp-8);">Einmalzahlung · MWST exkl. · Rechnung nach Workshop</p>
+          <div class="workshop-features" style="position:relative;z-index:1;">
+            <div class="workshop-feature"><span class="workshop-feature__icon">✓</span><span><strong>Halbtages-Workshop</strong> (4h) vor Ort oder per Video</span></div>
+            <div class="workshop-feature"><span class="workshop-feature__icon">✓</span><span><strong>Vorbereitungs-Fragebogen</strong> und individuelle Vorbereitung</span></div>
+            <div class="workshop-feature"><span class="workshop-feature__icon">✓</span><span><strong>KI-Readiness-Analyse</strong> deines Unternehmens</span></div>
+            <div class="workshop-feature"><span class="workshop-feature__icon">✓</span><span><strong>Top-3-Potenziale</strong> priorisiert und bewertet</span></div>
+            <div class="workshop-feature"><span class="workshop-feature__icon">✓</span><span><strong>Tool-Empfehlungen</strong> passend zu Branche und Budget</span></div>
+            <div class="workshop-feature"><span class="workshop-feature__icon">✓</span><span><strong>Schriftlicher 90-Tage-Aktionsplan</strong> (PDF)</span></div>
+            <div class="workshop-feature"><span class="workshop-feature__icon">✓</span><span><strong>30 Tage Follow-up</strong> per E-Mail inklusive</span></div>
+            <div class="workshop-feature"><span class="workshop-feature__icon">✓</span><span><strong>Zufriedenheitsgarantie</strong> oder Geld zurück</span></div>
+          </div>
+          <div style="position:relative;z-index:1;">
+            <a href="#anfrage" class="btn btn--primary btn--lg">🎯 Jetzt Workshop anfragen</a>
+            <p style="font-size:var(--text-sm);color:var(--clr-text-faint);margin-top:var(--sp-4);">Antwort innerhalb von 24 Stunden · Noch 3 Plätze im Juli</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+      <div class="container container--narrow">
+        <div class="section-header section-header--center reveal">
+          <div class="section-label">FAQ</div>
+          <h2 class="section-title">Häufige Fragen<br><span class="gradient-text">beantwortet</span></h2>
+        </div>
+        <div>
+          <div class="faq-item reveal">
+            <div class="faq-question">Für welche KMU-Größen eignet sich der Workshop? <span>+</span></div>
+            <div class="faq-answer">Der Workshop ist ideal für Unternehmen mit 2–50 Mitarbeitenden in der Deutschschweiz. Ob Einzelunternehmen oder Familienbetrieb mit mehreren Standorten – die Inhalte werden vollständig auf deine Situation zugeschnitten.</div>
+          </div>
+          <div class="faq-item reveal reveal-delay-1">
+            <div class="faq-question">Muss ich technisches Vorwissen mitbringen? <span>+</span></div>
+            <div class="faq-answer">Nein, überhaupt nicht. Der Workshop ist bewusst für Menschen konzipiert, die kein IT-Hintergrundwissen haben. Wir sprechen Klartext, keine Tech-Sprache.</div>
+          </div>
+          <div class="faq-item reveal reveal-delay-2">
+            <div class="faq-question">Findet der Workshop vor Ort oder remote statt? <span>+</span></div>
+            <div class="faq-answer">Beides ist möglich. Remote über Zoom oder Teams, oder ich komme zu dir in die Deutschschweiz (Reisekosten ab Sargans werden pauschal mit CHF 100 berechnet).</div>
+          </div>
+          <div class="faq-item reveal reveal-delay-3">
+            <div class="faq-question">Was passiert, wenn ich mit den Ergebnissen nicht zufrieden bin? <span>+</span></div>
+            <div class="faq-answer">Wenn du am Ende des Workshops sagst, du hast keine konkreten, umsetzbaren nächsten Schritte erhalten, bekommst du den vollen Betrag zurück. Ohne Diskussion. Das ist meine persönliche Garantie.</div>
+          </div>
+          <div class="faq-item reveal">
+            <div class="faq-question">Wie schnell kann ich nach der Anfrage einen Termin bekommen? <span>+</span></div>
+            <div class="faq-answer">In der Regel innerhalb von 1–2 Wochen. Melde dich jetzt über das Formular, ich antworte innerhalb von 24 Stunden mit Terminvorschlägen.</div>
+          </div>
+          <div class="faq-item reveal reveal-delay-1">
+            <div class="faq-question">Gibt es Gruppenrabatte für mehrere Führungskräfte? <span>+</span></div>
+            <div class="faq-answer">Ja. Wenn du den Workshop mit 2–3 Personen aus deinem KMU besuchst, bleibt der Preis gleich. Mehr Köpfe im Raum bedeuten in der Regel bessere Ergebnisse, weil mehr Perspektiven eingebracht werden.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Anfrage-Formular -->
+    <section id="anfrage">
+      <div class="container container--narrow">
+        <div class="card reveal" style="padding:var(--sp-12);">
+          <div class="section-label">Anfrage</div>
+          <h2 class="section-title" style="font-size:var(--text-4xl);">Workshop<br><span class="gradient-text">anfragen</span></h2>
+          <p style="color:var(--clr-text-muted);margin-bottom:var(--sp-8);">Fülle das Formular aus und ich melde mich innerhalb von 24 Stunden mit Terminvorschlägen.</p>
+
+          <form id="contact-form" novalidate>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-4);">
+              <div class="form-group">
+                <label class="form-label" for="name">Dein Name *</label>
+                <input type="text" id="name" class="form-input" placeholder="Max Mustermann" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="company">Unternehmen *</label>
+                <input type="text" id="company" class="form-input" placeholder="Musterfirma GmbH" required autocomplete="organization">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">E-Mail-Adresse *</label>
+              <input type="email" id="email" class="form-input" placeholder="max@musterfirma.ch" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Telefon (optional)</label>
+              <input type="tel" id="phone" class="form-input" placeholder="+41 79 000 00 00" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="branche">Branche *</label>
+              <input type="text" id="branche" class="form-input" placeholder="z.B. Gastronomie, Treuhand, Handwerk..." required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="mitarbeitende">Anzahl Mitarbeitende</label>
+              <select id="mitarbeitende" class="form-input form-select">
+                <option value="">Bitte wählen...</option>
+                <option value="1">1 (Einzelunternehmen)</option>
+                <option value="2-5">2–5 Mitarbeitende</option>
+                <option value="6-15">6–15 Mitarbeitende</option>
+                <option value="16-50">16–50 Mitarbeitende</option>
+                <option value="50+">Mehr als 50</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="nachricht">Was beschäftigt dich aktuell am meisten? *</label>
+              <textarea id="nachricht" class="form-textarea" placeholder="Beschreib kurz, wo dein KMU gerade steht und was dich zum Workshop motiviert..." required></textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="format">Bevorzugtes Format</label>
+              <select id="format" class="form-input form-select">
+                <option value="remote">Remote (Zoom/Teams)</option>
+                <option value="vor-ort">Vor Ort (Deutschschweiz)</option>
+                <option value="egal">Egal</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg" style="width:100%;justify-content:center;">
+              🎯 Anfrage absenden
+            </button>
+            <p style="font-size:var(--text-xs);color:var(--clr-text-faint);margin-top:var(--sp-4);text-align:center;">
+              Deine Daten werden vertraulich behandelt und nicht an Dritte weitergegeben.
+              <a href="datenschutz.html" style="color:var(--clr-accent);">Datenschutzerklärung</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="nav__logo" style="margin-bottom:var(--sp-4);display:inline-flex;">
+            <div class="nav__logo-icon" aria-hidden="true">🤖</div>
+            <span>KMU-KI-Podcast</span>
+          </a>
+          <p class="footer__brand-desc">Der Schweizer Podcast für KMU-Inhaber und Führungskräfte, die KI praxisnah einsetzen wollen.</p>
+        </div>
+        <div>
+          <div class="footer__col-title">Podcast</div>
+          <nav class="footer__links">
+            <a href="podcast.html">Über den Podcast</a>
+            <a href="episoden.html">Alle Episoden</a>
+            <a href="feed.xml">RSS-Feed</a>
+          </nav>
+        </div>
+        <div>
+          <div class="footer__col-title">Inhalt</div>
+          <nav class="footer__links">
+            <a href="blog.html">Blog</a>
+            <a href="workshop.html">Workshop</a>
+            <a href="ueber.html">Über Stefan</a>
+            <a href="kontakt.html">Kontakt</a>
+          </nav>
+        </div>
+        <div>
+          <div class="footer__col-title">Rechtliches</div>
+          <nav class="footer__links">
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutz</a>
+          </nav>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 KMU-KI-Podcast · Stefan Wyder</span>
+        <div class="footer__bottom-links">
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scroll-top" aria-label="Zurück nach oben">↑</button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

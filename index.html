@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KMU-KI-Podcast – Künstliche Intelligenz für Schweizer KMU</title>
+  <meta name="description" content="Der Schweizer Podcast für KMU-Inhaber und Führungskräfte, die verstehen wollen, wie KI ihr Unternehmen voranbringt. Praxisnah, auf Schweizerdeutsch, ohne Fachjargon.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://wyst933.github.io/KMU/index.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="KMU-KI-Podcast – KI für Schweizer KMU">
+  <meta property="og:description" content="Praxisnah, ohne Fachjargon: So nutzen Schweizer KMU Künstliche Intelligenz.">
+  <meta property="og:url"         content="https://wyst933.github.io/KMU/">
+  <meta property="og:image"       content="https://wyst933.github.io/KMU/assets/images/og-image.png">
+  <meta property="og:locale"      content="de_CH">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="KMU-KI-Podcast – KI für Schweizer KMU">
+  <meta name="twitter:description" content="Praxisnah, ohne Fachjargon: So nutzen Schweizer KMU Künstliche Intelligenz.">
+  <meta name="twitter:image"       content="https://wyst933.github.io/KMU/assets/images/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastSeries",
+    "name": "KMU-KI-Podcast",
+    "description": "Der Schweizer Podcast für KMU-Inhaber und Führungskräfte, die Künstliche Intelligenz praxisnah einsetzen wollen.",
+    "url": "https://wyst933.github.io/KMU/",
+    "author": { "@type": "Person", "name": "Stefan Wyder" },
+    "inLanguage": "de-CH",
+    "genre": "Business, Technology, AI"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Aurora Background -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-orb aurora-orb-1"></div>
+    <div class="aurora-orb aurora-orb-2"></div>
+    <div class="aurora-orb aurora-orb-3"></div>
+  </div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <canvas id="particle-canvas" aria-hidden="true" style="position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0.6;"></canvas>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="Hauptnavigation">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo" aria-label="KMU-KI-Podcast Startseite">
+          <div class="nav__logo-icon" aria-hidden="true">🤖</div>
+          <span>KMU-KI-Podcast</span>
+        </a>
+        <div class="nav__links" role="menubar">
+          <a href="podcast.html"   role="menuitem">Podcast</a>
+          <a href="episoden.html"  role="menuitem">Episoden</a>
+          <a href="blog.html"      role="menuitem">Blog</a>
+          <a href="ueber.html"     role="menuitem">Über</a>
+          <a href="kontakt.html"   role="menuitem">Kontakt</a>
+        </div>
+        <div class="nav__cta">
+          
+          <button class="nav__hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="nav__mobile" id="mobile-menu" role="menu" aria-label="Mobile Navigation">
+      <a href="podcast.html"  role="menuitem">🎙️ Podcast</a>
+      <a href="episoden.html" role="menuitem">📋 Episoden</a>
+      <a href="blog.html"     role="menuitem">📝 Blog</a>
+      <a href="ueber.html"    role="menuitem">👤 Über uns</a>
+      <a href="kontakt.html"  role="menuitem">✉️ Kontakt</a>
+      
+    </div>
+  </nav>
+
+  <div class="wrapper">
+
+    <!-- ═══ HERO ═══ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__eyebrow" aria-label="Neu">
+          <span>🇨🇭</span>
+          <span>Der KI-Podcast für Schweizer KMU</span>
+        </div>
+        <h1 class="hero__title" id="hero-title">
+          KI, die wirklich<br>
+          <span class="gradient-text">im KMU funktioniert.</span>
+        </h1>
+        <p class="hero__subtitle">
+          Praxisnah, auf Schweizerdeutsch, ohne Fachjargon. Jede Episode zeigt dir konkret, wie du KI in deinem Betrieb einsetzen kannst – heute, nicht irgendwann.
+        </p>
+        <div class="hero__cta">
+          <a href="episoden.html" class="btn btn--primary btn--lg">
+            <span>🎧</span> Jetzt reinhören
+          </a>
+        </div>
+
+        <!-- Platform Links -->
+        <div class="platforms mt-10">
+          <span style="font-size:var(--text-sm);color:var(--clr-text-faint);margin-right:var(--sp-2);">Hören auf:</span>
+          <a href="#" class="platform-link" aria-label="Auf Spotify hören">
+            <span class="platform-link__icon">🎵</span> Spotify
+          </a>
+          <a href="#" class="platform-link" aria-label="Auf Apple Podcasts hören">
+            <span class="platform-link__icon">🎙️</span> Apple Podcasts
+          </a>
+          <a href="feed.xml" class="platform-link" aria-label="RSS Feed abonnieren">
+            <span class="platform-link__icon">📡</span> RSS
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero__stats" role="list" aria-label="Podcast-Statistiken">
+          <div role="listitem">
+            <div class="hero__stat-value" data-target="8" data-suffix="+" aria-label="Mehr als 8 Episoden">0</div>
+            <div class="hero__stat-label">Episoden</div>
+          </div>
+          <div role="listitem">
+            <div class="hero__stat-value" data-target="500" data-suffix="+" aria-label="Mehr als 500 Hörer">0</div>
+            <div class="hero__stat-label">Monatliche Hörer</div>
+          </div>
+          <div role="listitem">
+            <div class="hero__stat-value" data-target="100" data-suffix="%" aria-label="100% Schweizer KMU-Fokus">0</div>
+            <div class="hero__stat-label">KMU-Fokus</div>
+          </div>
+          <div role="listitem">
+            <div class="hero__stat-value" data-target="0" data-suffix="CHF" aria-label="Kostenlos">0</div>
+            <div class="hero__stat-label">Kosten zum Hören</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ NEUESTE EPISODEN ═══ -->
+    <section aria-labelledby="episodes-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Neueste Episoden</div>
+          <h2 class="section-title" id="episodes-heading">
+            Frisch aus dem<br><span class="gradient-text">Mikrofon</span>
+          </h2>
+          <p class="section-subtitle">Konkrete KI-Anwendungsfälle für deinen Alltag – jede Woche eine neue Folge.</p>
+        </div>
+
+        <div class="episodes-grid">
+          <!-- EP08 -->
+          <article class="card episode-card reveal" aria-label="Episode 8">
+            <div class="episode-card__number">EP08</div>
+            <div style="display:flex;gap:var(--sp-2);flex-wrap:wrap;margin-bottom:var(--sp-4);">
+              <span class="badge badge--blue">KI-Tools</span>
+              <span class="badge badge--purple">Automation</span>
+            </div>
+            <h3 class="episode-card__title">Wie ChatGPT meinen Arbeitsalltag auf den Kopf gestellt hat – und was ich dabei gelernt habe</h3>
+            <p class="episode-card__desc">Stefan zeigt offen, welche KI-Tools im Alltag wirklich funktionieren – und welche überschätzt sind. Mit konkreten Tipps für KMU-Inhaber.</p>
+            <div class="episode-card__meta">
+              <span class="episode-card__meta-item">🕐 22 Min.</span>
+              <span class="episode-card__meta-item">📅 Juni 2025</span>
+            </div>
+            <a href="episodes/ep08.html" class="episode-card__play" aria-label="Episode 8 anhören">
+              ▶ Anhören <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- EP07 -->
+          <article class="card episode-card reveal reveal-delay-1" aria-label="Episode 7">
+            <div class="episode-card__number">EP07</div>
+            <div style="display:flex;gap:var(--sp-2);flex-wrap:wrap;margin-bottom:var(--sp-4);">
+              <span class="badge badge--cyan">Marketing</span>
+            </div>
+            <h3 class="episode-card__title">KI-gestützte Texterstellung: So schreibt dein KMU schneller und besser</h3>
+            <p class="episode-card__desc">Von Produktbeschreibungen bis Social-Media-Posts – KI kann Texte generieren, die wirklich klingen wie du. Aber nur, wenn du weißt wie.</p>
+            <div class="episode-card__meta">
+              <span class="episode-card__meta-item">🕐 19 Min.</span>
+              <span class="episode-card__meta-item">📅 Mai 2025</span>
+            </div>
+            <a href="episodes/ep07.html" class="episode-card__play" aria-label="Episode 7 anhören">
+              ▶ Anhören <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- EP06 -->
+          <article class="card episode-card reveal reveal-delay-2" aria-label="Episode 6">
+            <div class="episode-card__number">EP06</div>
+            <div style="display:flex;gap:var(--sp-2);flex-wrap:wrap;margin-bottom:var(--sp-4);">
+              <span class="badge badge--green">Kosten</span>
+              <span class="badge badge--blue">ROI</span>
+            </div>
+            <h3 class="episode-card__title">Was kostet KI wirklich? Eine ehrliche Rechnung für Schweizer KMU</h3>
+            <p class="episode-card__desc">Monatliche Abos, Implementierungskosten, Zeitaufwand für Einarbeitung – Stefan rechnet durch, was KI im ersten Jahr wirklich kostet.</p>
+            <div class="episode-card__meta">
+              <span class="episode-card__meta-item">🕐 26 Min.</span>
+              <span class="episode-card__meta-item">📅 Mai 2025</span>
+            </div>
+            <a href="episodes/ep06.html" class="episode-card__play" aria-label="Episode 6 anhören">
+              ▶ Anhören <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+
+        <div class="text-center mt-10">
+          <a href="episoden.html" class="btn btn--secondary">Alle Episoden ansehen →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ BLOG PREVIEW ═══ -->
+    <section aria-labelledby="blog-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Blog</div>
+          <h2 class="section-title" id="blog-heading">
+            KI-Wissen für<br><span class="gradient-text">deinen Betrieb</span>
+          </h2>
+          <p class="section-subtitle">Artikel, Guides und Praxisberichte – alles, was du über KI im KMU-Kontext wissen musst.</p>
+        </div>
+
+        <div class="blog-grid">
+          <a href="blog/ki-einstieg-kmu.html" class="card blog-card reveal" aria-label="Blog-Artikel: KI-Einstieg für KMU">
+            <div class="blog-card__category">Einstieg</div>
+            <h3 class="blog-card__title">Die 5 KI-Tools, mit denen Schweizer KMU 2025 sofort starten können</h3>
+            <p class="blog-card__excerpt">Kein Entwickler nötig, kein riesiges Budget. Diese fünf Tools kann jedes KMU morgen früh einsetzen.</p>
+            <div class="blog-card__footer">
+              <span>Stefan Wyder</span>
+              <span>5 Min. Lesezeit</span>
+            </div>
+          </a>
+
+          <a href="blog/ki-kosten-nutzen.html" class="card blog-card reveal reveal-delay-1" aria-label="Blog-Artikel: KI Kosten-Nutzen">
+            <div class="blog-card__category">Strategie</div>
+            <h3 class="blog-card__title">KI-ROI im KMU: Wie du den Nutzen von KI wirklich misst</h3>
+            <p class="blog-card__excerpt">Stunden gespart, Fehler vermieden, Kunden begeistert – so rechnest du den tatsächlichen Wert von KI-Investitionen aus.</p>
+            <div class="blog-card__footer">
+              <span>Stefan Wyder</span>
+              <span>7 Min. Lesezeit</span>
+            </div>
+          </a>
+
+          <a href="blog/ki-datenschutz-schweiz.html" class="card blog-card reveal reveal-delay-2" aria-label="Blog-Artikel: KI Datenschutz Schweiz">
+            <div class="blog-card__category">Datenschutz</div>
+            <h3 class="blog-card__title">KI und DSG: Was Schweizer KMU beim Datenschutz beachten müssen</h3>
+            <p class="blog-card__excerpt">Das revidierte Datenschutzgesetz gilt auch für KI-Tools. Hier erfährst du, was du tun musst – und was du getrost ignorieren kannst.</p>
+            <div class="blog-card__footer">
+              <span>Stefan Wyder</span>
+              <span>9 Min. Lesezeit</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="text-center mt-10">
+          <a href="blog.html" class="btn btn--secondary">Alle Artikel lesen →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ TESTIMONIALS ═══ -->
+    <section aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="section-label">Stimmen</div>
+          <h2 class="section-title" id="testimonials-heading">
+            Was KMU-Inhaber<br><span class="gradient-text">sagen</span>
+          </h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="card reveal">
+            <p class="testimonial-card__quote">„Endlich ein Podcast, der nicht aus dem Silicon Valley spricht, sondern aus der Schweiz. Stefan versteht, wie ein KMU wirklich tickt."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">MB</div>
+              <div>
+                <div class="testimonial-card__name">Markus B.</div>
+                <div class="testimonial-card__role">Inhaber, Sanitärtechnik AG, Winterthur</div>
+              </div>
+            </div>
+          </div>
+          <div class="card reveal reveal-delay-1">
+            <p class="testimonial-card__quote">„Ich hab nach EP05 direkt ein Tool ausprobiert. Innerhalb einer Woche hab ich 3 Stunden pro Woche eingespart. Der Podcast hat sich also schon mehr als gelohnt."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">SK</div>
+              <div>
+                <div class="testimonial-card__name">Sandra K.</div>
+                <div class="testimonial-card__role">Geschäftsführerin, Treuhandbüro, Zürich</div>
+              </div>
+            </div>
+          </div>
+          
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ NEWSLETTER ═══ -->
+    <section aria-labelledby="newsletter-heading">
+      <div class="container container--narrow">
+        <div class="card" style="text-align:center;padding:var(--sp-16) var(--sp-12);">
+          <div class="section-label" style="justify-content:center;margin-bottom:var(--sp-4);">Newsletter</div>
+          <h2 class="section-title" id="newsletter-heading" style="font-size:var(--text-4xl);">
+            Keine Episode<br><span class="gradient-text">verpassen</span>
+          </h2>
+          <p class="section-subtitle" style="margin:0 auto var(--sp-8);">
+            Neue Episoden und exklusive KI-Tipps. Kein Spam, Abmeldung jederzeit.
+          </p>
+          <div style="display:flex;justify-content:center;">
+            <form class="newsletter-form" role="form" aria-label="Newsletter-Anmeldung">
+              <input type="email" class="newsletter-input" placeholder="deine@email.ch" required aria-label="E-Mail-Adresse eingeben" autocomplete="email">
+              <button type="submit" class="btn btn--primary">Abonnieren</button>
+            </form>
+          </div>
+          <p style="font-size:var(--text-xs);color:var(--clr-text-faint);margin-top:var(--sp-4);">
+            Mit der Anmeldung akzeptierst du unsere <a href="datenschutz.html" style="color:var(--clr-accent);">Datenschutzerklärung</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /wrapper -->
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="nav__logo" style="margin-bottom:var(--sp-4);display:inline-flex;">
+            <div class="nav__logo-icon" aria-hidden="true">🤖</div>
+            <span>KMU-KI-Podcast</span>
+          </a>
+          <p class="footer__brand-desc">Der Schweizer Podcast für KMU-Inhaber und Führungskräfte, die KI praxisnah einsetzen wollen – ohne Fachjargon.</p>
+        </div>
+        <div>
+          <div class="footer__col-title">Podcast</div>
+          <nav class="footer__links" aria-label="Podcast-Links">
+            <a href="podcast.html">Über den Podcast</a>
+            <a href="episoden.html">Alle Episoden</a>
+            <a href="feed.xml">RSS-Feed</a>
+            <a href="#">Spotify</a>
+            <a href="#">Apple Podcasts</a>
+          </nav>
+        </div>
+        <div>
+          <div class="footer__col-title">Inhalt</div>
+          <nav class="footer__links" aria-label="Inhalts-Links">
+            <a href="blog.html">Blog</a>
+            <a href="ueber.html">Über Stefan</a>
+            <a href="kontakt.html">Kontakt</a>
+          </nav>
+        </div>
+        <div>
+          <div class="footer__col-title">Rechtliches</div>
+          <nav class="footer__links" aria-label="Rechtliche Links">
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutz</a>
+          </nav>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 KMU-KI-Podcast · Stefan Wyder · Alle Rechte vorbehalten</span>
+        <div class="footer__bottom-links">
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button id="scroll-top" aria-label="Zurück nach oben" title="Zurück nach oben">↑</button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

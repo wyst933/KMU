@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – KMU-KI-Podcast</title>
+  <meta name="description" content="Schreib mir direkt – ob Feedback zum Podcast, Themenvorschlag oder Frage zu einem Artikel.">
+  <link rel="canonical" href="https://wyst933.github.io/KMU/kontakt.html">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true"><div class="aurora-orb aurora-orb-1"></div><div class="aurora-orb aurora-orb-2"></div><div class="aurora-orb aurora-orb-3"></div></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <nav class="nav" role="navigation"><div class="container"><div class="nav__inner">
+    <a href="index.html" class="nav__logo"><div class="nav__logo-icon">🤖</div><span>KMU-KI-Podcast</span></a>
+    <div class="nav__links"><a href="podcast.html">Podcast</a><a href="episoden.html">Episoden</a><a href="blog.html">Blog</a><a href="ueber.html">Über</a><a href="kontakt.html" class="active">Kontakt</a></div>
+    <div class="nav__cta"><button class="nav__hamburger" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button></div>
+  </div></div>
+  <div class="nav__mobile"><a href="podcast.html">🎙️ Podcast</a><a href="episoden.html">📋 Episoden</a><a href="blog.html">📝 Blog</a><a href="ueber.html">👤 Über uns</a><a href="kontakt.html">✉️ Kontakt</a></div>
+  </nav>
+  <div class="wrapper">
+    <div class="page-header"><div class="container">
+      <div class="hero__eyebrow" style="margin:0 auto var(--sp-6);display:inline-flex;">✉️ Kontakt</div>
+      <h1 class="page-header__title">Lass uns<br><span class="gradient-text">reden</span></h1>
+      <p class="page-header__subtitle">Feedback, Themenvorschlag oder einfach Hallo – ich freue mich über jede Nachricht und antworte innerhalb von 24h.</p>
+    </div></div>
+
+    <section><div class="container">
+      <div style="display:grid;grid-template-columns:1fr 2fr;gap:var(--sp-16);align-items:start;">
+        <div>
+          <div class="card reveal" style="padding:var(--sp-8);">
+            <h2 style="font-size:var(--text-xl);font-weight:700;color:var(--clr-white);margin-bottom:var(--sp-6);">So erreichst du mich</h2>
+            <div style="display:flex;flex-direction:column;gap:var(--sp-6);">
+              <div>
+                <div style="font-size:var(--text-xs);color:var(--clr-text-faint);font-weight:700;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:var(--sp-2);">E-Mail</div>
+                <a href="mailto:hallo@kmu-ki-podcast.ch" style="color:var(--clr-accent);font-size:var(--text-sm);">hallo@kmu-ki-podcast.ch</a>
+              </div>
+              <div>
+                <div style="font-size:var(--text-xs);color:var(--clr-text-faint);font-weight:700;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:var(--sp-2);">Antwortzeit</div>
+                <div style="color:var(--clr-text-muted);font-size:var(--text-sm);">Innerhalb von 24 Stunden</div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="card reveal reveal-delay-1 mt-6" style="padding:var(--sp-8);">
+            <h3 style="font-size:var(--text-lg);font-weight:700;color:var(--clr-white);margin-bottom:var(--sp-4);">Themen für Nachrichten</h3>
+            <ul style="display:flex;flex-direction:column;gap:var(--sp-3);">
+              <li style="display:flex;gap:var(--sp-2);color:var(--clr-text-muted);font-size:var(--text-sm);"><span>💡</span> Themenvorschlag für eine Episode</li>
+              <li style="display:flex;gap:var(--sp-2);color:var(--clr-text-muted);font-size:var(--text-sm);"><span>🎙️</span> Gastauftritt oder Kooperation</li>
+              <li style="display:flex;gap:var(--sp-2);color:var(--clr-text-muted);font-size:var(--text-sm);"><span>📝</span> Feedback zu einer Episode</li>
+              <li style="display:flex;gap:var(--sp-2);color:var(--clr-text-muted);font-size:var(--text-sm);"><span>❓</span> Frage zu einem Artikel</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card reveal reveal-delay-2" style="padding:var(--sp-10);">
+          <h2 style="font-size:var(--text-2xl);font-weight:700;color:var(--clr-white);margin-bottom:var(--sp-8);">Schreib mir direkt</h2>
+          <form id="contact-form" novalidate>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-4);">
+              <div class="form-group"><label class="form-label" for="name">Name *</label><input type="text" id="name" class="form-input" placeholder="Max Mustermann" required autocomplete="name"></div>
+              <div class="form-group"><label class="form-label" for="email">E-Mail *</label><input type="email" id="email" class="form-input" placeholder="max@firma.ch" required autocomplete="email"></div>
+            </div>
+            <div class="form-group"><label class="form-label" for="betreff">Betreff *</label>
+              <select id="betreff" class="form-input form-select" required>
+                <option value="">Bitte wählen...</option>
+                                <option>Themenvorschlag</option>
+                <option>Feedback</option>
+                <option>Kooperation</option>
+                <option>Sonstiges</option>
+              </select>
+            </div>
+            <div class="form-group"><label class="form-label" for="nachricht">Deine Nachricht *</label><textarea id="nachricht" class="form-textarea" placeholder="Was möchtest du mir mitteilen?" required></textarea></div>
+            <button type="submit" class="btn btn--primary btn--lg" style="width:100%;justify-content:center;">✉️ Nachricht senden</button>
+            <p style="font-size:var(--text-xs);color:var(--clr-text-faint);margin-top:var(--sp-4);text-align:center;">Deine Daten werden vertraulich behandelt. <a href="datenschutz.html" style="color:var(--clr-accent);">Datenschutzerklärung</a></p>
+          </form>
+        </div>
+      </div>
+    </div></section>
+  </div>
+
+  <footer class="footer" role="contentinfo"><div class="container">
+    <div class="footer__grid">
+      <div><a href="index.html" class="nav__logo" style="margin-bottom:var(--sp-4);display:inline-flex;"><div class="nav__logo-icon">🤖</div><span>KMU-KI-Podcast</span></a><p class="footer__brand-desc">Der Schweizer Podcast für KMU-Inhaber.</p></div>
+      <div><div class="footer__col-title">Podcast</div><nav class="footer__links"><a href="podcast.html">Über den Podcast</a><a href="episoden.html">Alle Episoden</a><a href="feed.xml">RSS-Feed</a></nav></div>
+      <div><div class="footer__col-title">Inhalt</div><nav class="footer__links"><a href="blog.html">Blog</a><a href="ueber.html">Über Stefan</a></nav></div>
+      <div><div class="footer__col-title">Rechtliches</div><nav class="footer__links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav></div>
+    </div>
+    <div class="footer__bottom"><span>© 2025 KMU-KI-Podcast · Stefan Wyder</span><div class="footer__bottom-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></div>
+  </div></footer>
+  <button id="scroll-top" aria-label="Zurück nach oben">↑</button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
